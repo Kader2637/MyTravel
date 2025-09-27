@@ -1,0 +1,277 @@
+<!doctype html>
+<html lang="id">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <title>Blog — Aurora Travels</title>
+  <meta name="description" content="Blog Aurora Travels: tips, panduan, dan inspirasi perjalanan." />
+  <meta property="og:title" content="Blog — Aurora Travels" />
+  <meta property="og:description" content="Tips, panduan, dan inspirasi perjalanan." />
+  <meta property="og:image" content="assets/bromo.png" />
+  <meta property="og:type" content="website" />
+  <script src="https://cdn.tailwindcss.com"></script>
+  <style>
+    :root{ --brand:#2E7D32; --accent:#00A8E8; --warn:#FFC107 }
+    html{ scroll-behavior:smooth }
+    .line-clamp-2{display:-webkit-box;-webkit-line-clamp:2;-webkit-box-orient:vertical;overflow:hidden}
+    .line-clamp-3{display:-webkit-box;-webkit-line-clamp:3;-webkit-box-orient:vertical;overflow:hidden}
+  </style>
+  <link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 64 64'%3E%3Crect width='64' height='64' rx='12' fill='%232E7D32'/%3E%3Ctext x='50%25' y='53%25' dominant-baseline='middle' text-anchor='middle' font-size='40' font-family='Arial' fill='white'%3EA%3C/text%3E%3C/svg%3E" />
+</head>
+<body class="bg-white text-slate-800">
+  <!-- NAV -->
+  <header class="sticky top-0 z-50 w-full border-b border-slate-200/80 bg-white/90 backdrop-blur">
+    <div class="mx-auto max-w-7xl px-4 md:px-6 lg:px-8 flex h-16 items-center justify-between">
+      <a href="index.html" class="flex items-center gap-2">
+        <div class="flex h-9 w-9 items-center justify-center rounded-xl bg-[color:var(--brand)]/10">
+          <span class="text-lg font-extrabold text-[color:var(--brand)]">A</span>
+        </div>
+        <div class="leading-tight">
+          <div class="text-sm font-bold text-slate-900">Aurora Travels</div>
+          <div class="text-xs text-slate-500">Journey that Inspires</div>
+        </div>
+      </a>
+      <nav class="hidden items-center gap-6 md:flex text-sm font-medium">
+        <a class="hover:text-[color:var(--brand)]" href="paket.html">Paket Tur</a>
+        <a class="hover:text-[color:var(--brand)] text-[color:var(--brand)] font-semibold" href="blog.html" aria-current="page">Blog</a>
+        <a class="hover:text-[color:var(--brand)]" href="tentang.html">Tentang</a>
+        <a class="hover:text-[color:var(--brand)]" href="faq.html">FAQ</a>
+        <a class="hover:text-[color:var(--brand)]" href="kontak.html">Kontak</a>
+        <a href="paket.html" class="ml-2 inline-flex items-center justify-center rounded-2xl bg-[color:var(--brand)] px-5 py-2.5 text-white shadow-sm transition hover:brightness-110">Rencanakan Perjalanan</a>
+      </nav>
+      <button id="menuBtn" class="inline-flex h-10 w-10 items-center justify-center rounded-xl border border-slate-200 md:hidden">
+        <span class="sr-only">Toggle menu</span>
+        <div class="space-y-1.5"><div class="h-0.5 w-5 bg-slate-700"></div><div class="h-0.5 w-5 bg-slate-700"></div><div class="h-0.5 w-5 bg-slate-700"></div></div>
+      </button>
+    </div>
+    <div id="mobileNav" class="hidden border-t border-slate-200 bg-white md:hidden">
+      <div class="mx-auto max-w-7xl px-4 md:px-6 lg:px-8 py-3 space-y-2">
+        <a class="block rounded-xl px-3 py-2 hover:bg-slate-50" href="index.html">Beranda</a>
+        <a class="block rounded-xl px-3 py-2 hover:bg-slate-50" href="paket.html">Paket Tur</a>
+        <a class="block rounded-xl px-3 py-2 hover:bg-slate-50 font-semibold text-[color:var(--brand)]" href="blog.html">Blog</a>
+        <a class="block rounded-xl px-3 py-2 hover:bg-slate-50" href="tentang.html">Tentang</a>
+        <a class="block rounded-xl px-3 py-2 hover:bg-slate-50" href="faq.html">FAQ</a>
+        <a class="block rounded-xl px-3 py-2 hover:bg-slate-50" href="kontak.html">Kontak</a>
+      </div>
+    </div>
+  </header>
+  <script>document.addEventListener('click',e=>{if(e.target.id==='menuBtn') document.getElementById('mobileNav').classList.toggle('hidden');});</script>
+
+  <main>
+    <!-- HERO (Bromo saja di sini) -->
+    <section class="relative overflow-hidden">
+      <div class="absolute inset-0">
+        <img src="assets/bromo.png" alt="Aurora Blog" class="h-full w-full object-cover opacity-80">
+      </div>
+      <div class="relative bg-gradient-to-b from-white/70 to-white/95">
+        <div class="mx-auto max-w-7xl px-4 md:px-6 lg:px-8 py-12">
+          <div class="max-w-2xl">
+            <span class="inline-flex items-center gap-2 rounded-full bg-[color:var(--brand)]/10 px-3 py-1 text-xs font-medium text-[color:var(--brand)]">Blog Perjalanan</span>
+            <h1 class="mt-3 text-3xl md:text-5xl font-extrabold leading-tight text-slate-900">Tips, panduan & inspirasi dari konsultan kami</h1>
+            <p class="mt-3 text-slate-700">Artikel ringan tapi daging—mulai dari packing, visa, sampai itinerary yang realistis.</p>
+            <div class="mt-5 flex max-w-md gap-3">
+              <input id="q" placeholder="Cari artikel…" class="flex-1 rounded-xl border border-slate-200 px-3 py-2 text-sm focus:outline-none focus:ring-2 focus:ring-[color:var(--accent)] bg-white/90 backdrop-blur" />
+              <select id="cat" class="w-40 rounded-xl border border-slate-200 px-3 py-2 text-sm focus:outline-none focus:ring-2 focus:ring-[color:var(--accent)] bg-white/90 backdrop-blur">
+                <option value="">Semua</option><option>Tips</option><option>Visa</option><option>Itinerary</option>
+              </select>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- KONTEN: editorial layout -->
+    <section class="py-10">
+      <div class="mx-auto max-w-7xl px-4 md:px-6 lg:px-8 grid gap-8 lg:grid-cols-12">
+        <!-- MAIN -->
+        <div class="lg:col-span-8 space-y-6" id="mainList">
+          <!-- Post unggulan (otomatis ambil indeks 0) -->
+          <article id="feat" class="overflow-hidden rounded-3xl border border-slate-200 bg-white shadow-sm">
+            <a id="featLink" href="#" class="block">
+              <div class="relative">
+                <img id="featImg" src="" alt="" class="h-64 w-full object-cover md:h-80" onerror="this.src='assets/bromo.png'">
+                <div class="absolute bottom-0 inset-x-0 h-20 bg-gradient-to-t from-black/60 to-transparent"></div>
+                <div class="absolute bottom-3 left-4 text-white/90 text-xs" id="featMeta"></div>
+              </div>
+              <div class="p-5">
+                <h2 id="featTitle" class="text-2xl md:text-3xl font-bold text-slate-900"></h2>
+                <p id="featEx" class="mt-2 text-slate-600"></p>
+              </div>
+            </a>
+          </article>
+
+          <!-- List artikel (media card horizontal) -->
+          <div id="list" class="space-y-4"></div>
+
+          <div id="nores" class="hidden rounded-2xl border border-slate-200 bg-white p-6 text-center text-slate-600">Tidak ada artikel yang cocok.</div>
+        </div>
+
+        <!-- SIDEBAR -->
+        <aside class="lg:col-span-4 space-y-6">
+          <div class="rounded-2xl border border-slate-200 bg-white p-5 shadow-sm">
+            <h3 class="text-sm font-semibold text-slate-900">Kategori</h3>
+            <div class="mt-3 flex flex-wrap gap-2 text-sm">
+              <button data-cat="" class="catbtn rounded-full border border-slate-200 px-3 py-1 hover:bg-slate-50">Semua</button>
+              <button data-cat="Tips" class="catbtn rounded-full border border-slate-200 px-3 py-1 hover:bg-slate-50">Tips</button>
+              <button data-cat="Visa" class="catbtn rounded-full border border-slate-200 px-3 py-1 hover:bg-slate-50">Visa</button>
+              <button data-cat="Itinerary" class="catbtn rounded-full border border-slate-200 px-3 py-1 hover:bg-slate-50">Itinerary</button>
+            </div>
+          </div>
+
+          <div class="rounded-2xl border border-slate-200 bg-white p-5 shadow-sm">
+            <h3 class="text-sm font-semibold text-slate-900">Paling banyak dibaca</h3>
+            <div id="popular" class="mt-4 space-y-3"></div>
+          </div>
+
+          <div class="rounded-2xl border border-slate-200 bg-white p-5 shadow-sm">
+            <h3 class="text-sm font-semibold text-slate-900">Butuh saran itinerary?</h3>
+            <p class="mt-1 text-sm text-slate-600">Tanya cepat via WhatsApp. Gratis konsultasi awal.</p>
+            <a href="https://wa.me/6281234567890?text=Halo%20Aurora%20Travels%2C%20mohon%20bantu%20rekomendasi%20itinerary" target="_blank" rel="noreferrer"
+               class="mt-3 inline-flex w-full items-center justify-center rounded-2xl bg-[color:var(--brand)] px-4 py-2 text-sm font-semibold text-white hover:brightness-110">Chat WhatsApp</a>
+          </div>
+        </aside>
+      </div>
+    </section>
+  </main>
+
+  <!-- FOOTER (yang kamu minta) -->
+  <footer class="mt-16 border-t border-slate-200 bg-slate-50">
+    <div class="mx-auto max-w-7xl px-4 md:px-6 lg:px-8 grid gap-10 py-12 md:grid-cols-4">
+      <div>
+        <div class="mb-3 text-lg font-bold text-slate-900">Aurora Travels</div>
+        <p class="text-sm text-slate-600">Perusahaan perjalanan yang membantu Anda mewujudkan liburan impian dengan layanan profesional dan personal.</p>
+        <div class="mt-4 flex gap-2 text-xs text-slate-700">
+          <span class="inline-flex items-center rounded-full border border-slate-200 bg-white px-3 py-1">License T/A</span>
+          <span class="inline-flex items-center rounded-full border border-slate-200 bg-white px-3 py-1">Since 2018</span>
+          <span class="inline-flex items-center rounded-full border border-slate-200 bg-white px-3 py-1">Trusted</span>
+        </div>
+      </div>
+      <div>
+        <div class="mb-3 text-sm font-semibold text-slate-900">Navigasi</div>
+        <ul class="space-y-2 text-sm">
+          <li><a class="hover:text-[color:var(--brand)]" href="paket.html">Paket Tur</a></li>
+          <li><a class="hover:text-[color:var(--brand)]" href="tentang.html">Tentang</a></li>
+          <li><a class="hover:text-[color:var(--brand)]" href="blog.html">Blog</a></li>
+          <li><a class="hover:text-[color:var(--brand)]" href="faq.html">FAQ</a></li>
+          <li><a class="hover:text-[color:var(--brand)]" href="privasi.html">Kebijakan Privasi</a></li>
+          <li><a class="hover:text-[color:var(--brand)]" href="syarat.html">Syarat & Ketentuan</a></li>
+        </ul>
+      </div>
+      <div>
+        <div class="mb-3 text-sm font-semibold text-slate-900">Kontak</div>
+        <ul class="space-y-2 text-sm text-slate-700">
+          <li>Alamat: Jl. Harmoni No. 88, Jakarta</li>
+          <li>Email: <a class="text-[color:var(--accent)]" href="mailto:halo@auroratravels.id">halo@auroratravels.id</a></li>
+          <li>Telepon: <a class="text-[color:var(--accent)]" href="tel:+622112345678">(021) 123-456-78</a></li>
+          <li>WhatsApp: <a class="text-[color:var(--accent)]" href="https://wa.me/6281234567890" target="_blank" rel="noreferrer">+62 812-3456-7890</a></li>
+        </ul>
+      </div>
+      <div>
+        <div class="mb-3 text-sm font-semibold text-slate-900">Berlangganan Newsletter</div>
+        <div class="rounded-2xl border border-slate-200 bg-white shadow-sm p-4">
+          <form id="newsForm" class="flex flex-col gap-3">
+            <input id="newsEmail" type="email" placeholder="Email Anda" class="w-full rounded-xl border border-slate-200 px-3 py-2 text-sm focus:outline-none focus:ring-2 focus:ring-[color:var(--accent)]" />
+            <button class="inline-flex items-center justify-center rounded-2xl bg-[color:var(--brand)] px-5 py-2.5 text-sm font-semibold text-white shadow-sm transition hover:brightness-110" type="submit">Langganan</button>
+            <p class="text-xs text-slate-500">Dapatkan promo & tips perjalanan terbaru setiap minggu.</p>
+            <div id="newsThanks" class="hidden text-sm text-[color:var(--brand)]">Terima kasih! Kami telah menambahkan Anda ke daftar kami.</div>
+          </form>
+        </div>
+      </div>
+    </div>
+    <div class="border-t border-slate-200 py-6 text-center text-xs text-slate-500">© 2025 Aurora Travels. All rights reserved.</div>
+  </footer>
+
+  <!-- Floating WhatsApp -->
+  <a id="waFloat" href="#" target="_blank" rel="noreferrer"
+     class="fixed bottom-5 right-5 inline-flex items-center gap-2 rounded-full bg-green-500 px-4 py-3 text-white shadow-lg ring-1 ring-black/5 transition hover:brightness-110">
+    <svg aria-hidden="true" width="18" height="18" viewBox="0 0 32 32" fill="currentColor"><path d="M19.11 17.3c-.27-.13-1.57-.77-1.82-.86-.24-.09-.42-.13-.6.13-.18.26-.69.85-.85 1.03-.16.19-.31.19-.58.06-.27-.13-1.14-.42-2.17-1.35-.8-.71-1.34-1.58-1.5-1.85-.16-.26-.02-.4.11-.53.12-.12.27-.31.4-.47.13-.16.18-.26.27-.44.09-.19.04-.32-.02-.45-.06-.13-.6-1.45-.82-1.99-.22-.53-.44-.46-.6-.47l-.51-.01c-.16 0-.45.06-.69.32-.24.26-.91.9-.91 2.2 0 1.3.94 2.55 1.07 2.72.13.17 1.85 2.82 4.49 3.96.63.27 1.12.43 1.5.55.63.2 1.2.17 1.65.1.5-.07 1.57-.64 1.79-1.27.22-.63.22-1.17.15-1.28-.06-.11-.24-.18-.51-.31z"/><path d="M16.01 3C9.94 3 5 7.94 5 13.99c0 2.19.64 4.23 1.75 5.94L6 28l8.26-2.71c1.7.94 3.64 1.47 5.75 1.47 6.07 0 11-4.94 11-11S22.08 3 16.01 3zm4.01 19.58c-1.82 0-3.5-.53-4.93-1.44l-.35-.21-4.92 1.61 1.6-4.8-.23-.37a8.88 8.88 0 0 1-1.38-4.79c0-4.93 4.01-8.94 8.95-8.94s8.95 4.01 8.95 8.94-4.01 9-8.95 9z"/></svg>
+    <span class="hidden sm:inline">WhatsApp</span>
+  </a>
+
+  <!-- SCRIPTS -->
+  <script>
+    const WA_NUMBER = '6281234567890';
+    const waFloat = document.getElementById('waFloat');
+    waFloat.href = `https://wa.me/${WA_NUMBER}?text=${encodeURIComponent('Halo Aurora Travels, saya ingin tanya seputar artikel di blog.')}`;
+
+    // Artikel: BROMO hanya di hero. Card gunakan gambar lain (fallback ke bromo).
+    const ARTICLES = [
+      { slug:'tips-packing-ringkas', title:'7 Tips Packing Ringkas', date:'2025-08-20', category:'Tips', cover:'assets/bali.png', excerpt:'Packing cerdas bikin perjalanan lebih ringan. Ini daftar ringkasnya...' },
+      { slug:'panduan-visa-singkat', title:'Panduan Singkat Mengurus Visa', date:'2025-07-05', category:'Visa', cover:'assets/labuan-bajo.png', excerpt:'Urutan langkah mengurus visa agar proses lancar dan cepat.' },
+      { slug:'itinerary-bali-4h3m', title:'Itinerary Bali 4H3M Hemat Waktu', date:'2025-06-10', category:'Itinerary', cover:'assets/jepang.png', excerpt:'Rute efisien Uluwatu–Ubud–Penida tanpa capek pindah-pindah hotel.' },
+      { slug:'rahasia-ticket-murah', title:'Rahasia Dapat Tiket Murah', date:'2025-05-12', category:'Tips', cover:'assets/raja-ampat.png', excerpt:'Waktu terbaik beli tiket, alert harga, dan trik split booking.' },
+    ];
+
+    // FEAT
+    const feat = ARTICLES[0];
+    document.getElementById('featLink').href = `blog-${feat.slug}.html`;
+    document.getElementById('featImg').src = feat.cover;
+    document.getElementById('featImg').alt = feat.title;
+    document.getElementById('featMeta').innerText = new Date(feat.date).toLocaleDateString('id-ID') + ' • ' + feat.category;
+    document.getElementById('featTitle').innerText = feat.title;
+    document.getElementById('featEx').innerText = feat.excerpt;
+
+    // LIST (skip featured)
+    const list = document.getElementById('list');
+    const nores = document.getElementById('nores');
+
+    const mediaCard = (a)=>`
+      <article class="group overflow-hidden rounded-2xl border border-slate-200 bg-white shadow-sm">
+        <a href="blog-${a.slug}.html" class="flex gap-4 p-4">
+          <div class="relative w-40 shrink-0 overflow-hidden rounded-xl">
+            <img src="${a.cover}" alt="${a.title}" onerror="this.src='assets/bromo.png'"
+                 class="h-28 w-full object-cover transition duration-300 group-hover:scale-[1.03]" />
+          </div>
+          <div class="min-w-0">
+            <div class="text-xs text-slate-500">${new Date(a.date).toLocaleDateString('id-ID')} • ${a.category}</div>
+            <h3 class="mt-1 text-lg font-semibold text-slate-900 line-clamp-2">${a.title}</h3>
+            <p class="mt-1 text-sm text-slate-600 line-clamp-3">${a.excerpt}</p>
+            <div class="mt-3 inline-flex items-center gap-2 text-[13px] font-medium text-[color:var(--brand)]">
+              Baca selengkapnya
+              <svg width="14" height="14" viewBox="0 0 24 24" fill="none"><path d="M13 5l7 7-7 7M20 12H4" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/></svg>
+            </div>
+          </div>
+        </a>
+      </article>`;
+
+    function render(){
+      const q = document.getElementById('q').value.trim().toLowerCase();
+      const cat = document.getElementById('cat').value;
+      const filtered = ARTICLES.slice(1).filter(a=>{
+        const byQ = q ? (a.title.toLowerCase().includes(q) || a.excerpt.toLowerCase().includes(q)) : true;
+        const byC = cat ? a.category===cat : true;
+        return byQ && byC;
+      });
+      list.innerHTML = filtered.map(mediaCard).join('');
+      nores.classList.toggle('hidden', filtered.length!==0);
+    }
+    render();
+
+    ['q','cat'].forEach(id=>{
+      const el=document.getElementById(id);
+      el.addEventListener('input',render); el.addEventListener('change',render);
+    });
+
+    // Sidebar popular (3 teratas)
+    const popular = document.getElementById('popular');
+    popular.innerHTML = ARTICLES.slice(0,3).map(a=>`
+      <a href="blog-${a.slug}.html" class="flex items-center gap-3 rounded-xl p-2 hover:bg-slate-50">
+        <img src="${a.cover}" alt="${a.title}" onerror="this.src='assets/bromo.png'" class="h-12 w-12 rounded-lg object-cover">
+        <div class="min-w-0">
+          <div class="text-[11px] text-slate-500">${a.category}</div>
+          <div class="text-sm font-medium text-slate-900 line-clamp-2">${a.title}</div>
+        </div>
+      </a>
+    `).join('');
+
+    // Newsletter
+    const nf=document.getElementById('newsForm');
+    if(nf) nf.addEventListener('submit',e=>{
+      e.preventDefault();
+      const em=document.getElementById('newsEmail').value.trim();
+      if(!/\S+@\S+\.\S+/.test(em))return alert('Email tidak valid');
+      document.getElementById('newsThanks').classList.remove('hidden');
+    });
+  </script>
+</body>
+</html>

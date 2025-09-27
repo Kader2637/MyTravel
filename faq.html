@@ -1,0 +1,352 @@
+<!doctype html>
+<html lang="id">
+
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width,initial-scale=1" />
+  <title>FAQ — Aurora Travels</title>
+  <script src="https://cdn.tailwindcss.com"></script>
+  <style>
+    :root {
+      --brand: #2E7D32;
+      --accent: #00A8E8;
+      --warn: #FFC107
+    }
+
+    html {
+      scroll-behavior: smooth
+    }
+
+    .soft-card {
+      box-shadow: 0 1px 0 rgba(2, 6, 23, .04), 0 1px 2px rgba(2, 6, 23, .06)
+    }
+
+    .faq-open {
+      border-color: rgb(46 125 50);
+      background: #f6fff7
+    }
+  </style>
+</head>
+
+<body class="bg-white text-slate-800">
+
+  <!-- NAV -->
+  <header class="sticky top-0 z-50 w-full border-b border-slate-200/80 bg-white/90 backdrop-blur">
+    <div class="mx-auto max-w-7xl px-4 md:px-6 lg:px-8 flex h-16 items-center justify-between">
+      <a href="index.html" class="flex items-center gap-2">
+        <div class="flex h-9 w-9 items-center justify-center rounded-xl bg-[color:var(--brand)]/10">
+          <span class="text-lg font-extrabold text-[color:var(--brand)]">A</span>
+        </div>
+        <div class="leading-tight">
+          <div class="text-sm font-bold text-slate-900">Aurora Travels</div>
+          <div class="text-xs text-slate-500">Journey that Inspires</div>
+        </div>
+      </a>
+      <nav class="hidden items-center gap-6 md:flex text-sm font-medium">
+        <a class="hover:text-[color:var(--brand)]" href="paket.html">Paket Tur</a>
+        <a class="hover:text-[color:var(--brand)]" href="blog.html">Blog</a>
+        <a class="hover:text-[color:var(--brand)]" href="tentang.html">Tentang</a>
+        <a class="hover:text-[color:var(--brand)] text-[color:var(--brand)] font-semibold" href="faq.html"
+          aria-current="page">FAQ</a>
+        <a class="hover:text-[color:var(--brand)]" href="kontak.html">Kontak</a>
+        <a href="paket.html"
+          class="ml-2 inline-flex items-center justify-center rounded-2xl bg-[color:var(--brand)] px-5 py-2.5 text-white shadow-sm transition hover:brightness-110">Rencanakan
+          Perjalanan</a>
+      </nav>
+      <button id="menuBtn"
+        class="inline-flex h-10 w-10 items-center justify-center rounded-xl border border-slate-200 md:hidden">
+        <span class="sr-only">Toggle menu</span>
+        <div class="space-y-1.5">
+          <div class="h-0.5 w-5 bg-slate-700"></div>
+          <div class="h-0.5 w-5 bg-slate-700"></div>
+          <div class="h-0.5 w-5 bg-slate-700"></div>
+        </div>
+      </button>
+    </div>
+    <div id="mobileNav" class="hidden border-t border-slate-200 bg-white md:hidden">
+      <div class="mx-auto max-w-7xl px-4 md:px-6 lg:px-8 py-3 space-y-2">
+        <a class="block rounded-xl px-3 py-2 hover:bg-slate-50" href="index.html">Beranda</a>
+        <a class="block rounded-xl px-3 py-2 hover:bg-slate-50" href="paket.html">Paket Tur</a>
+        <a class="block rounded-xl px-3 py-2 hover:bg-slate-50" href="blog.html">Blog</a>
+        <a class="block rounded-xl px-3 py-2 hover:bg-slate-50" href="tentang.html">Tentang</a>
+        <a class="block rounded-xl px-3 py-2 hover:bg-slate-50 font-semibold text-[color:var(--brand)]"
+          href="faq.html">FAQ</a>
+        <a class="block rounded-xl px-3 py-2 hover:bg-slate-50" href="kontak.html">Kontak</a>
+      </div>
+    </div>
+  </header>
+  <script>
+    document.addEventListener('click', e => {
+      if (e.target.id === 'menuBtn') document.getElementById('mobileNav').classList.toggle('hidden');
+    });
+  </script>
+
+  <main>
+    <!-- HERO -->
+    <section class="border-b border-slate-200 bg-gradient-to-b from-white to-slate-50">
+      <div class="mx-auto max-w-7xl px-4 md:px-6 lg:px-8 py-10">
+        <!-- TEKS HERO (dibatasi agar rapi) -->
+        <div class="max-w-3xl">
+          <div
+            class="inline-flex items-center gap-2 rounded-full bg-[color:var(--brand)]/10 px-3 py-1 text-xs font-medium text-[color:var(--brand)]">
+            Pusat Bantuan • 24/7
+          </div>
+          <h1 class="mt-3 text-3xl md:text-4xl font-extrabold text-slate-900 leading-tight">
+            Pertanyaan yang sering ditanyakan (FAQ)
+          </h1>
+          <p class="mt-2 text-slate-600">
+            Cari jawaban cepat tentang pemesanan, pembayaran, pembatalan, visa, dan lainnya.
+            Kalau masih bingung, klik tombol WhatsApp di kanan bawah ya.
+          </p>
+        </div>
+
+        <!-- FILTER BAR (FULL WIDTH DI DESKTOP) -->
+        <div class="mt-5 md:mt-8">
+          <div class="rounded-2xl border border-slate-200 bg-white p-4 md:p-5 soft-card">
+            <!-- Desktop: semua sejajar satu baris -->
+            <div class="grid gap-3 md:grid-cols-12">
+              <input id="q" placeholder="Cari: pembatalan, reschedule, visa, dsb…"
+                class="h-11 w-full md:col-span-4 rounded-xl border border-slate-200 px-3 text-sm focus:outline-none focus:ring-2 focus:ring-[color:var(--accent)]" />
+
+              <div class="md:col-span-8">
+                <div class="flex flex-wrap items-center gap-2">
+                  <button data-cat=""
+                    class="cat-btn rounded-full border border-slate-200 bg-white px-3 py-1.5 text-xs font-medium text-slate-700">
+                    Semua
+                  </button>
+                  <button data-cat="Booking"
+                    class="cat-btn rounded-full border border-slate-200 bg-white px-3 py-1.5 text-xs font-medium text-slate-700">
+                    Booking
+                  </button>
+                  <button data-cat="Pembayaran"
+                    class="cat-btn rounded-full border border-slate-200 bg-white px-3 py-1.5 text-xs font-medium text-slate-700">
+                    Pembayaran
+                  </button>
+                  <button data-cat="Pembatalan"
+                    class="cat-btn rounded-full border border-slate-200 bg-white px-3 py-1.5 text-xs font-medium text-slate-700">
+                    Pembatalan
+                  </button>
+                  <button data-cat="Visa"
+                    class="cat-btn rounded-full border border-slate-200 bg-white px-3 py-1.5 text-xs font-medium text-slate-700">
+                    Visa
+                  </button>
+                  <button data-cat="Lainnya"
+                    class="cat-btn rounded-full border border-slate-200 bg-white px-3 py-1.5 text-xs font-medium text-slate-700">
+                    Lainnya
+                  </button>
+                </div>
+              </div>
+            </div>
+            <!-- /grid -->
+          </div>
+        </div>
+      </div>
+    </section>
+
+
+    <!-- LIST FAQ -->
+    <section class="py-10">
+      <div class="mx-auto max-w-7xl px-4 md:px-6 lg:px-8">
+        <div id="faqList" class="space-y-3"></div>
+        <div id="empty" class="hidden mt-6 rounded-2xl border border-slate-200 bg-white p-6 text-center text-slate-600">
+          Tidak ada hasil. Coba kata kunci lain.
+        </div>
+
+        <!-- CTA bawah -->
+        <div class="mt-8 rounded-2xl border border-slate-200 bg-white p-6 soft-card">
+          <div class="grid items-center gap-6 md:grid-cols-2">
+            <div>
+              <h3 class="text-xl font-semibold text-slate-900">Masih ada pertanyaan?</h3>
+              <p class="mt-1 text-sm text-slate-600">Tim kami siap bantu lewat WhatsApp atau email kapan pun.</p>
+            </div>
+            <div class="md:text-right">
+              <a href="https://wa.me/6281234567890?text=Halo%20Aurora%20Travels%2C%20saya%20ingin%20tanya%20soal%20FAQ"
+                target="_blank" rel="noreferrer"
+                class="inline-flex items-center justify-center rounded-2xl bg-[color:var(--brand)] px-5 py-2.5 text-white shadow-sm transition hover:brightness-110">
+                Chat WhatsApp Sekarang
+              </a>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <!-- FOOTER -->
+  <footer class="mt-16 border-t border-slate-200 bg-slate-50">
+    <div class="mx-auto max-w-7xl px-4 md:px-6 lg:px-8 grid gap-10 py-12 md:grid-cols-4">
+      <div>
+        <div class="mb-3 text-lg font-bold text-slate-900">Aurora Travels</div>
+        <p class="text-sm text-slate-600">Perusahaan perjalanan yang membantu Anda mewujudkan liburan impian dengan
+          layanan profesional dan personal.</p>
+        <div class="mt-4 flex gap-2 text-xs text-slate-700">
+          <span class="inline-flex items-center rounded-full border border-slate-200 bg-white px-3 py-1">License
+            T/A</span>
+          <span class="inline-flex items-center rounded-full border border-slate-200 bg-white px-3 py-1">Since
+            2018</span>
+          <span class="inline-flex items-center rounded-full border border-slate-200 bg-white px-3 py-1">Trusted</span>
+        </div>
+      </div>
+      <div>
+        <div class="mb-3 text-sm font-semibold text-slate-900">Navigasi</div>
+        <ul class="space-y-2 text-sm">
+          <li><a class="hover:text-[color:var(--brand)]" href="paket.html">Paket Tur</a></li>
+          <li><a class="hover:text-[color:var(--brand)]" href="tentang.html">Tentang</a></li>
+          <li><a class="hover:text-[color:var(--brand)]" href="blog.html">Blog</a></li>
+          <li><a class="hover:text-[color:var(--brand)]" href="faq.html">FAQ</a></li>
+          <li><a class="hover:text-[color:var(--brand)]" href="privasi.html">Kebijakan Privasi</a></li>
+          <li><a class="hover:text-[color:var(--brand)]" href="syarat.html">Syarat & Ketentuan</a></li>
+        </ul>
+      </div>
+      <div>
+        <div class="mb-3 text-sm font-semibold text-slate-900">Kontak</div>
+        <ul class="space-y-2 text-sm text-slate-700">
+          <li>Alamat: Jl. Harmoni No. 88, Jakarta</li>
+          <li>Email: <a class="text-[color:var(--accent)]" href="mailto:halo@auroratravels.id">halo@auroratravels.id</a>
+          </li>
+          <li>Telepon: <a class="text-[color:var(--accent)]" href="tel:+622112345678">(021) 123-456-78</a></li>
+          <li>WhatsApp: <a class="text-[color:var(--accent)]" href="https://wa.me/6281234567890" target="_blank"
+              rel="noreferrer">+62 812-3456-7890</a></li>
+        </ul>
+      </div>
+      <div>
+        <div class="mb-3 text-sm font-semibold text-slate-900">Berlangganan Newsletter</div>
+        <div class="rounded-2xl border border-slate-200 bg-white shadow-sm p-4">
+          <form id="newsForm" class="flex flex-col gap-3">
+            <input id="newsEmail" type="email" placeholder="Email Anda"
+              class="w-full rounded-xl border border-slate-200 px-3 py-2 text-sm focus:outline-none focus:ring-2 focus:ring-[color:var(--accent)]" />
+            <button
+              class="inline-flex items-center justify-center rounded-2xl bg-[color:var(--brand)] px-5 py-2.5 text-sm font-semibold text-white shadow-sm transition hover:brightness-110"
+              type="submit">Langganan</button>
+            <p class="text-xs text-slate-500">Dapatkan promo & tips perjalanan terbaru setiap minggu.</p>
+            <div id="newsThanks" class="hidden text-sm text-[color:var(--brand)]">Terima kasih! Kami telah menambahkan
+              Anda ke daftar kami.</div>
+          </form>
+        </div>
+      </div>
+    </div>
+    <div class="border-t border-slate-200 py-6 text-center text-xs text-slate-500">© 2025 Aurora Travels. All rights
+      reserved.</div>
+  </footer>
+
+  <!-- Floating WhatsApp -->
+  <a id="waFloat" href="#" target="_blank" rel="noreferrer"
+    class="fixed bottom-5 right-5 inline-flex items-center gap-2 rounded-full bg-green-500 px-4 py-3 text-white shadow-lg ring-1 ring-black/5 transition hover:brightness-110">
+    <svg aria-hidden="true" width="18" height="18" viewBox="0 0 32 32" fill="currentColor">
+      <path
+        d="M19.11 17.3c-.27-.13-1.57-.77-1.82-.86-.24-.09-.42-.13-.6.13-.18.26-.69.85-.85 1.03-.16.19-.31.19-.58.06-.27-.13-1.14-.42-2.17-1.35-.8-.71-1.34-1.58-1.5-1.85-.16-.26-.02-.4.11-.53.12-.12.27-.31.4-.47.13-.16.18-.26.27-.44.09-.19.04-.32-.02-.45-.06-.13-.6-1.45-.82-1.99-.22-.53-.44-.46-.6-.47l-.51-.01c-.16 0-.45.06-.69.32-.24.26-.91.9-.91 2.2 0 1.3.94 2.55 1.07 2.72.13.17 1.85 2.82 4.49 3.96.63.27 1.12.43 1.5.55.63.2 1.2.17 1.65.1.5-.07 1.57-.64 1.79-1.27.22-.63.22-1.17.15-1.28-.06-.11-.24-.18-.51-.31z" />
+      <path
+        d="M16.01 3C9.94 3 5 7.94 5 13.99c0 2.19.64 4.23 1.75 5.94L6 28l8.26-2.71c1.7.94 3.64 1.47 5.75 1.47 6.07 0 11-4.94 11-11S22.08 3 16.01 3zm4.01 19.58c-1.82 0-3.5-.53-4.93-1.44l-.35-.21-4.92 1.61 1.6-4.8-.23-.37a8.88 8.88 0 0 1-1.38-4.79c0-4.93 4.01-8.94 8.95-8.94s8.95 4.01 8.95 8.94-4.01 9-8.95 9z" />
+    </svg>
+    <span class="hidden sm:inline">WhatsApp</span>
+  </a>
+
+  <!-- SCRIPTS -->
+  <script>
+    // ==== CONFIG ====
+    const WA_NUMBER = '6281234567890';
+    document.getElementById('waFloat').href =
+      `https://wa.me/${WA_NUMBER}?text=${encodeURIComponent('Halo Aurora Travels, saya ingin tanya soal FAQ di website.')}`;
+
+    // Newsletter
+    const nf = document.getElementById('newsForm');
+    if (nf) nf.addEventListener('submit', e => {
+      e.preventDefault();
+      const em = document.getElementById('newsEmail').value.trim();
+      if (!/\S+@\S+\.\S+/.test(em)) return alert('Email tidak valid');
+      document.getElementById('newsThanks').classList.remove('hidden');
+    });
+
+    // ==== DATA FAQ ====
+    const FAQS = [
+      { q: 'Bagaimana cara booking paket?', a: 'Pilih paket di halaman Paket, klik “Booking via WhatsApp”, sebutkan tanggal & jumlah peserta. Konsultan kami akan konfirmasi ketersediaan & harga.', cat: 'Booking' },
+      { q: 'Apa saja metode pembayaran?', a: 'Transfer bank (BCA, Mandiri), VA, kartu kredit (3D Secure). DP minimal 30% untuk amankan kuota.', cat: 'Pembayaran' },
+      { q: 'Kebijakan pembatalan?', a: 'H-14: potong 25% • H-7: potong 50% • < H-3: potong 100%. Biaya pihak ketiga mengikuti kebijakan masing-masing.', cat: 'Pembatalan' },
+      { q: 'Bisa reschedule?', a: 'Bisa, tergantung ketersediaan vendor. Selisih harga (jika ada) dibebankan ke pemesan.', cat: 'Pembatalan' },
+      { q: 'Apakah bisa bantu urus visa?', a: 'Bisa. Kami sediakan checklist dokumen, form, appointment, hingga tracking status.', cat: 'Visa' },
+      { q: 'Apakah itinerary bisa custom?', a: 'Bisa. Sebutkan preferensi (tempo, minat, budget). Konsultan kami menyesuaikan rute & durasi.', cat: 'Booking' },
+      { q: 'Apakah harga sudah termasuk tiket pesawat?', a: 'Bervariasi per paket. Cek detail paket. Jika belum termasuk, kami bisa bantu cari opsi terbaik.', cat: 'Pembayaran' },
+      { q: 'Dukungan saat perjalanan?', a: 'Tim hotline 24/7 via WhatsApp/telepon untuk bantuan darurat, perubahan jadwal, dan koordinasi lapangan.', cat: 'Lainnya' },
+    ];
+
+    // ==== RENDERER ====
+    const listEl = document.getElementById('faqList');
+    const emptyEl = document.getElementById('empty');
+    const qInput = document.getElementById('q');
+    const catBtns = Array.from(document.querySelectorAll('.cat-btn'));
+    let activeCat = ''; // semua
+
+    function itemTemplate(item, idx) {
+      const id = 'faq-' + idx;
+      return `
+        <div class="rounded-2xl border border-slate-200 bg-white soft-card overflow-hidden">
+          <button aria-expanded="false" aria-controls="${id}"
+                  class="w-full flex items-start justify-between gap-4 p-4 text-left transition hover:bg-slate-50">
+            <span class="font-semibold text-slate-900">${item.q}</span>
+            <svg class="shrink-0 mt-1" width="18" height="18" viewBox="0 0 24 24" fill="none">
+              <path d="M6 9l6 6 6-6" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/>
+            </svg>
+          </button>
+          <div id="${id}" hidden class="px-4 pb-4 text-sm text-slate-600">
+            ${item.a}
+            <div class="mt-3 inline-flex items-center rounded-full bg-slate-100 px-2.5 py-1 text-xs text-slate-600">Kategori: ${item.cat}</div>
+          </div>
+        </div>
+      `;
+    }
+
+    function render() {
+      const q = qInput.value.trim().toLowerCase();
+      const items = FAQS.filter(f => {
+        const byQ = q ? (f.q.toLowerCase().includes(q) || f.a.toLowerCase().includes(q)) : true;
+        const byCat = activeCat ? f.cat === activeCat : true;
+        return byQ && byCat;
+      });
+      listEl.innerHTML = items.map(itemTemplate).join('');
+      emptyEl.classList.toggle('hidden', items.length !== 0);
+
+      // bind accordion
+      listEl.querySelectorAll('button[aria-controls]').forEach(btn => {
+        btn.addEventListener('click', () => {
+          const panelId = btn.getAttribute('aria-controls');
+          const panel = document.getElementById(panelId);
+
+          // close others (accordion single-open)
+          listEl.querySelectorAll('button[aria-controls]').forEach(b => {
+            const pid = b.getAttribute('aria-controls');
+            const p = document.getElementById(pid);
+            if (b !== btn) { b.setAttribute('aria-expanded', 'false'); p.hidden = true; b.parentElement.classList.remove('faq-open'); }
+          });
+
+          const expanded = btn.getAttribute('aria-expanded') === 'true';
+          btn.setAttribute('aria-expanded', String(!expanded));
+          panel.hidden = expanded;
+          btn.parentElement.classList.toggle('faq-open', !expanded);
+        });
+      });
+
+      // deep link support: #faq-index (0-based)
+      if (location.hash.startsWith('#faq-')) {
+        const idx = parseInt(location.hash.replace('#faq-', ''), 10);
+        const targetBtn = listEl.querySelectorAll('button[aria-controls]')[idx];
+        if (targetBtn) targetBtn.click();
+      }
+    }
+
+    render();
+    qInput.addEventListener('input', render);
+
+    catBtns.forEach(b => {
+      b.addEventListener('click', () => {
+        activeCat = b.dataset.cat || '';
+        catBtns.forEach(x => x.classList.remove('ring-2', 'ring-[color:var(--brand)]', 'bg-emerald-50', 'text-emerald-700'));
+        b.classList.add('ring-2', 'ring-[color:var(--brand)]', 'bg-emerald-50', 'text-emerald-700');
+        render();
+      });
+    });
+    // set default "Semua" as active
+    catBtns[0].click();
+  </script>
+</body>
+
+</html>

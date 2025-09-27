@@ -1,0 +1,457 @@
+<!doctype html>
+<html lang="id">
+
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width,initial-scale=1" />
+  <title>Bali Escape 5H4M — Aurora Travels</title>
+  <script src="https://cdn.tailwindcss.com"></script>
+  <style>
+    :root {
+      --brand: #2E7D32;
+      --accent: #00A8E8;
+      --warn: #FFC107
+    }
+
+    html {
+      scroll-behavior: smooth
+    }
+
+    .soft-card {
+      box-shadow: 0 1px 0 rgba(2, 6, 23, .04), 0 1px 2px rgba(2, 6, 23, .06)
+    }
+  </style>
+  <link rel="icon"
+    href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 64 64'%3E%3Crect width='64' height='64' rx='12' fill='%232E7D32'/%3E%3Ctext x='50%25' y='53%25' dominant-baseline='middle' text-anchor='middle' font-size='40' font-family='Arial' fill='white'%3EA%3C/text%3E%3C/svg%3E" />
+</head>
+
+<body class="bg-white text-slate-800">
+
+  <!-- NAV -->
+  <header class="sticky top-0 z-50 w-full border-b border-slate-200/80 bg-white/90 backdrop-blur">
+    <div class="mx-auto max-w-7xl px-4 md:px-6 lg:px-8 flex h-16 items-center justify-between">
+      <a href="index.html" class="flex items-center gap-2">
+        <div class="flex h-9 w-9 items-center justify-center rounded-xl bg-[color:var(--brand)]/10">
+          <span class="text-lg font-extrabold text-[color:var(--brand)]">A</span>
+        </div>
+        <div class="leading-tight">
+          <div class="text-sm font-bold text-slate-900">Aurora Travels</div>
+          <div class="text-xs text-slate-500">Journey that Inspires</div>
+        </div>
+      </a>
+      <nav class="hidden items-center gap-6 md:flex text-sm font-medium">
+        <a class="hover:text-[color:var(--brand)] text-[color:var(--brand)] font-semibold" href="paket.html">Paket
+          Tur</a>
+        <a class="hover:text-[color:var(--brand)]" href="blog.html">Blog</a>
+        <a class="hover:text-[color:var(--brand)]" href="tentang.html">Tentang</a>
+        <a class="hover:text-[color:var(--brand)]" href="faq.html">FAQ</a>
+        <a class="hover:text-[color:var(--brand)]" href="kontak.html">Kontak</a>
+        <a href="paket.html"
+          class="ml-2 inline-flex items-center justify-center rounded-2xl bg-[color:var(--brand)] px-5 py-2.5 text-white shadow-sm transition hover:brightness-110">Rencanakan
+          Perjalanan</a>
+      </nav>
+      <button id="menuBtn"
+        class="inline-flex h-10 w-10 items-center justify-center rounded-xl border border-slate-200 md:hidden">
+        <span class="sr-only">Toggle menu</span>
+        <div class="space-y-1.5">
+          <div class="h-0.5 w-5 bg-slate-700"></div>
+          <div class="h-0.5 w-5 bg-slate-700"></div>
+          <div class="h-0.5 w-5 bg-slate-700"></div>
+        </div>
+      </button>
+    </div>
+    <div id="mobileNav" class="hidden border-t border-slate-200 bg-white md:hidden">
+      <div class="mx-auto max-w-7xl px-4 md:px-6 lg:px-8 py-3 space-y-2">
+        <a class="block rounded-xl px-3 py-2 hover:bg-slate-50" href="index.html">Beranda</a>
+        <a class="block rounded-xl px-3 py-2 hover:bg-slate-50" href="paket.html">Paket Tur</a>
+        <a class="block rounded-xl px-3 py-2 hover:bg-slate-50" href="blog.html">Blog</a>
+        <a class="block rounded-xl px-3 py-2 hover:bg-slate-50" href="tentang.html">Tentang</a>
+        <a class="block rounded-xl px-3 py-2 hover:bg-slate-50" href="faq.html">FAQ</a>
+        <a class="block rounded-xl px-3 py-2 hover:bg-slate-50" href="kontak.html">Kontak</a>
+      </div>
+    </div>
+  </header>
+  <script>
+    document.addEventListener('click', e => {
+      if (e.target.id === 'menuBtn') document.getElementById('mobileNav').classList.toggle('hidden');
+    });
+  </script>
+
+  <!-- HERO -->
+  <section class="relative">
+    <div class="w-full overflow-hidden">
+      <img loading="lazy"
+        src="assets/labuan-bajo.png"
+        class="w-full object-cover aspect-[16/9] md:aspect-[21/9]" alt="Bali Escape 5H4M" />
+    </div>
+  </section>
+
+  <!-- HEADER CARD -->
+  <section class="relative -mt-10">
+    <div class="mx-auto max-w-7xl px-4 md:px-6 lg:px-8">
+      <div class="rounded-2xl border border-slate-200 bg-white shadow-sm soft-card p-6">
+        <nav class="text-xs text-slate-500"><a class="hover:text-[color:var(--brand)]" href="index.html">Beranda</a> /
+          <a class="hover:text-[color:var(--brand)]" href="paket.html">Paket</a> / <span class="text-slate-700">Bali
+            Escape 5H4M</span></nav>
+        <div class="mt-3 flex flex-wrap items-start gap-4 md:items-center md:justify-between">
+          <div>
+            <h1 class="text-2xl md:text-3xl font-extrabold text-slate-900">Bali Escape 5H4M</h1>
+            <div class="mt-1 flex flex-wrap items-center gap-2 text-slate-600">
+              <span class="inline-flex items-center gap-2 rounded-full bg-slate-100 px-3 py-1 text-xs">
+                Bali • 5H4M
+              </span>
+              <span class="inline-flex items-center gap-2 rounded-full bg-amber-50 px-3 py-1 text-xs text-amber-800">
+                ★ 4.8 • 320+ ulasan
+              </span>
+              <span
+                class="inline-flex items-center gap-2 rounded-full bg-emerald-50 px-3 py-1 text-xs text-emerald-700">
+                Family Friendly
+              </span>
+            </div>
+          </div>
+          <div class="text-right">
+            <div class="text-xs text-slate-500 line-through">Rp 5.500.000</div>
+            <div class="text-sm text-slate-700">Mulai <span class="text-lg font-bold text-slate-900">Rp
+                4.850.000</span>/org</div>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- CONTENT -->
+  <main class="py-8">
+    <div class="mx-auto max-w-7xl px-4 md:px-6 lg:px-8 grid gap-6 lg:grid-cols-3">
+      <!-- LEFT: Gallery + tabs -->
+      <div class="lg:col-span-2 space-y-6">
+        <!-- Gallery -->
+        <section class="rounded-2xl border border-slate-200 bg-white p-4 soft-card">
+          <h2 class="text-lg font-semibold text-slate-900">Galeri</h2>
+          <div class="mt-3">
+            <div class="relative overflow-hidden rounded-xl border border-slate-200">
+              <img id="mainImg" class="w-full object-cover aspect-[16/9]"
+                src="https://images.unsplash.com/photo-1526779259212-939e64788e3c?q=80&w=2000&auto=format&fit=crop"
+                alt="Galeri utama">
+              <div
+                class="absolute left-3 top-3 inline-flex items-center rounded-full bg-white/90 px-2.5 py-1 text-xs font-medium text-slate-700 shadow-sm">
+                -12% Promo
+              </div>
+            </div>
+            <div class="mt-3 grid grid-cols-4 gap-3">
+              <img
+                data-src="https://images.unsplash.com/photo-1526779259212-939e64788e3c?q=80&w=1200&auto=format&fit=crop"
+                class="thumb h-20 w-full cursor-pointer rounded-lg object-cover border border-slate-200"
+                src="https://images.unsplash.com/photo-1526779259212-939e64788e3c?q=80&w=600&auto=format&fit=crop"
+                alt="thumb1">
+              <img data-src="https://images.unsplash.com/photo-1543248939-ff40856f65d4?q=80&w=1200&auto=format&fit=crop"
+                class="thumb h-20 w-full cursor-pointer rounded-lg object-cover border border-slate-200"
+                src="https://images.unsplash.com/photo-1543248939-ff40856f65d4?q=80&w=600&auto=format&fit=crop"
+                alt="thumb2">
+              <img
+                data-src="https://images.unsplash.com/photo-1537996194471-e657df975ab4?q=80&w=1200&auto=format&fit=crop"
+                class="thumb h-20 w-full cursor-pointer rounded-lg object-cover border border-slate-200"
+                src="https://images.unsplash.com/photo-1537996194471-e657df975ab4?q=80&w=600&auto=format&fit=crop"
+                alt="thumb3">
+              <img data-src="https://images.unsplash.com/photo-1543007630-9710e4a00a20?q=80&w=1200&auto=format&fit=crop"
+                class="thumb h-20 w-full cursor-pointer rounded-lg object-cover border border-slate-200"
+                src="https://images.unsplash.com/photo-1543007630-9710e4a00a20?q=80&w=600&auto=format&fit=crop"
+                alt="thumb4">
+            </div>
+          </div>
+        </section>
+
+        <!-- Highlights -->
+        <section class="rounded-2xl border border-slate-200 bg-white p-4 soft-card">
+          <h2 class="text-lg font-semibold text-slate-900">Highlight</h2>
+          <div class="mt-3 flex flex-wrap gap-2 text-xs">
+            <span class="inline-flex items-center rounded-full border border-slate-200 bg-white px-3 py-1">Nusa
+              Penida</span>
+            <span class="inline-flex items-center rounded-full border border-slate-200 bg-white px-3 py-1">Ubud Rice
+              Terrace</span>
+            <span class="inline-flex items-center rounded-full border border-slate-200 bg-white px-3 py-1">Tanah Lot
+              Sunset</span>
+            <span class="inline-flex items-center rounded-full border border-slate-200 bg-white px-3 py-1">Waterblow
+              Nusa Dua</span>
+            <span class="inline-flex items-center rounded-full border border-slate-200 bg-white px-3 py-1">Café Hopping
+              Canggu</span>
+          </div>
+        </section>
+
+        <!-- Tabs -->
+        <section class="rounded-2xl border border-slate-200 bg-white p-4 soft-card">
+          <div class="flex flex-wrap gap-2 border-b border-slate-200 pb-2">
+            <button data-tab="it"
+              class="tab-btn rounded-full bg-[color:var(--brand)]/10 px-3 py-1.5 text-sm font-medium text-[color:var(--brand)]">Itinerary</button>
+            <button data-tab="inc"
+              class="tab-btn rounded-full px-3 py-1.5 text-sm font-medium text-slate-700 hover:bg-slate-50">Termasuk</button>
+            <button data-tab="exc"
+              class="tab-btn rounded-full px-3 py-1.5 text-sm font-medium text-slate-700 hover:bg-slate-50">Tidak
+              Termasuk</button>
+            <button data-tab="faq"
+              class="tab-btn rounded-full px-3 py-1.5 text-sm font-medium text-slate-700 hover:bg-slate-50">FAQ</button>
+          </div>
+
+          <!-- Itinerary -->
+          <div id="tab-it" class="tab mt-4 space-y-3">
+            <details class="rounded-xl border border-slate-200 p-4" open>
+              <summary class="cursor-pointer text-sm font-semibold">Hari 1 — Kedatangan, Uluwatu & Jimbaran</summary>
+              <ul class="mt-2 list-disc list-inside text-sm text-slate-600 space-y-1">
+                <li>Jemput bandara, cek-in hotel</li>
+                <li>Pura Uluwatu & Kecak</li>
+                <li>Sunset dinner Jimbaran</li>
+              </ul>
+            </details>
+            <details class="rounded-xl border border-slate-200 p-4">
+              <summary class="cursor-pointer text-sm font-semibold">Hari 2 — Nusa Penida Day Trip</summary>
+              <ul class="mt-2 list-disc list-inside text-sm text-slate-600 space-y-1">
+                <li>Kelingking, Broken Beach, Angel Billabong</li>
+                <li>Snorkeling (opsional)</li>
+              </ul>
+            </details>
+            <details class="rounded-xl border border-slate-200 p-4">
+              <summary class="cursor-pointer text-sm font-semibold">Hari 3 — Ubud & Tanah Lot</summary>
+              <ul class="mt-2 list-disc list-inside text-sm text-slate-600 space-y-1">
+                <li>Tegallalang Rice Terrace, Swing</li>
+                <li>Monkey Forest / Coffe tasting</li>
+                <li>Tanah Lot Sunset</li>
+              </ul>
+            </details>
+            <details class="rounded-xl border border-slate-200 p-4">
+              <summary class="cursor-pointer text-sm font-semibold">Hari 4 — Leisure Canggu/Seminyak</summary>
+              <p class="mt-2 text-sm text-slate-600">Free time, café hopping, beach club (opsional).</p>
+            </details>
+            <details class="rounded-xl border border-slate-200 p-4">
+              <summary class="cursor-pointer text-sm font-semibold">Hari 5 — Checkout & Transfer</summary>
+              <p class="mt-2 text-sm text-slate-600">Belanja oleh-oleh, transfer bandara.</p>
+            </details>
+          </div>
+
+          <!-- Termasuk -->
+          <div id="tab-inc" class="tab mt-4 hidden">
+            <ul class="grid gap-2 sm:grid-cols-2 text-sm text-slate-700">
+              <li>• 4 malam hotel bintang 3/4 (twin share)</li>
+              <li>• Sarapan harian</li>
+              <li>• Mobil + driver + BBM</li>
+              <li>• Tiket objek wisata sesuai itinerary</li>
+              <li>• Fast boat Nusa Penida PP</li>
+              <li>• Guide lokal (hari tertentu)</li>
+              <li>• Air mineral</li>
+              <li>• Asuransi dasar perjalanan</li>
+            </ul>
+          </div>
+
+          <!-- Tidak Termasuk -->
+          <div id="tab-exc" class="tab mt-4 hidden">
+            <ul class="grid gap-2 sm:grid-cols-2 text-sm text-slate-700">
+              <li>• Tiket pesawat PP</li>
+              <li>• Makan siang & malam (kecuali disebutkan)</li>
+              <li>• Tipping opsional</li>
+              <li>• Pengeluaran pribadi</li>
+            </ul>
+          </div>
+
+          <!-- FAQ -->
+          <div id="tab-faq" class="tab mt-4 hidden space-y-3">
+            <details class="rounded-xl border border-slate-200 p-4">
+              <summary class="cursor-pointer text-sm font-semibold">Bagaimana kebijakan pembatalan?</summary>
+              <p class="mt-2 text-sm text-slate-600">H-14 refund 75%, H-7 refund 50%, &lt; H-3 refund 0% (bisa
+                re-schedule jika seat tersedia).</p>
+            </details>
+            <details class="rounded-xl border border-slate-200 p-4">
+              <summary class="cursor-pointer text-sm font-semibold">Bisa upgrade hotel?</summary>
+              <p class="mt-2 text-sm text-slate-600">Bisa, kami siapkan opsi bintang 5 / villa private.</p>
+            </details>
+            <details class="rounded-xl border border-slate-200 p-4">
+              <summary class="cursor-pointer text-sm font-semibold">Bisa private trip?</summary>
+              <p class="mt-2 text-sm text-slate-600">Bisa, itinerary bisa disesuaikan total.</p>
+            </details>
+          </div>
+        </section>
+      </div>
+
+      <!-- RIGHT: Booking widget -->
+      <aside class="lg:col-span-1">
+        <div class="sticky top-24 rounded-2xl border border-slate-200 bg-white p-5 soft-card">
+          <div class="flex items-start justify-between">
+            <div>
+              <div class="text-xs text-slate-500 line-through">Rp 5.500.000</div>
+              <div class="text-sm text-slate-700">Mulai <span class="text-lg font-bold text-slate-900">Rp
+                  4.850.000</span>/org</div>
+            </div>
+            <span class="rounded-full bg-red-500/10 px-3 py-1 text-xs font-semibold text-red-600">-12%</span>
+          </div>
+          <div class="mt-4 grid grid-cols-2 gap-2">
+            <div>
+              <label class="block text-xs text-slate-600">Tanggal</label>
+              <input type="date"
+                class="mt-1 w-full rounded-xl border border-slate-200 px-3 py-2 text-sm focus:outline-none focus:ring-2 focus:ring-[color:var(--accent)]">
+            </div>
+            <div>
+              <label class="block text-xs text-slate-600">Jumlah</label>
+              <select
+                class="mt-1 w-full rounded-xl border border-slate-200 px-3 py-2 text-sm focus:outline-none focus:ring-2 focus:ring-[color:var(--accent)]">
+                <option>2 orang</option>
+                <option>3 orang</option>
+                <option>4 orang</option>
+                <option>5+ orang</option>
+              </select>
+            </div>
+          </div>
+          <div class="mt-3 text-xs text-slate-600">
+            <div class="flex items-center justify-between"><span>Sisa kuota</span><span
+                class="font-medium text-slate-900">7 seat</span></div>
+            <div class="mt-1 h-2 w-full overflow-hidden rounded-full bg-slate-100">
+              <div class="h-full bg-[color:var(--brand)]" style="width:68%"></div>
+            </div>
+          </div>
+          <div class="mt-4 grid gap-2">
+            <a id="btnBooking" href="#" target="_blank" rel="noreferrer"
+              class="inline-flex items-center justify-center gap-2 rounded-2xl bg-[color:var(--brand)] px-4 py-2.5 text-sm font-semibold text-white shadow-sm transition hover:brightness-110">
+              Booking via WhatsApp
+            </a>
+            <a href="#tab-it"
+              class="inline-flex items-center justify-center gap-2 rounded-2xl border border-slate-200 bg-white px-4 py-2.5 text-sm font-semibold text-slate-700 hover:bg-slate-50">
+              Lihat Itinerary
+            </a>
+          </div>
+          <div class="mt-4 rounded-xl bg-slate-50 p-3 text-xs text-slate-700">
+            <div class="font-medium">Termasuk perlindungan dasar</div>
+            <div>Pelayanan 24/7 selama perjalanan.</div>
+          </div>
+        </div>
+      </aside>
+    </div>
+  </main>
+
+  <!-- MOBILE CTA BAR -->
+  <div class="fixed inset-x-0 bottom-0 z-40 border-t border-slate-200 bg-white/95 backdrop-blur md:hidden">
+    <div class="mx-auto max-w-7xl px-4 py-3 flex items-center justify-between">
+      <div>
+        <div class="text-[10px] text-slate-500 line-through">Rp 5.500.000</div>
+        <div class="text-sm">Mulai <span class="font-bold">Rp 4.850.000</span>/org</div>
+      </div>
+      <a id="btnBookingMobile" href="#" target="_blank" rel="noreferrer"
+        class="inline-flex items-center justify-center rounded-xl bg-[color:var(--brand)] px-4 py-2 text-sm font-semibold text-white shadow-sm">
+        Booking WA
+      </a>
+    </div>
+  </div>
+
+  <!-- FOOTER -->
+  <footer class="mt-16 border-t border-slate-200 bg-slate-50">
+    <div class="mx-auto max-w-7xl px-4 md:px-6 lg:px-8 grid gap-10 py-12 md:grid-cols-4">
+      <div>
+        <div class="mb-3 text-lg font-bold text-slate-900">Aurora Travels</div>
+        <p class="text-sm text-slate-600">Perusahaan perjalanan yang membantu Anda mewujudkan liburan impian dengan
+          layanan profesional dan personal.</p>
+        <div class="mt-4 flex gap-2 text-xs text-slate-700">
+          <span class="inline-flex items-center rounded-full border border-slate-200 bg-white px-3 py-1">License
+            T/A</span>
+          <span class="inline-flex items-center rounded-full border border-slate-200 bg-white px-3 py-1">Since
+            2018</span>
+          <span class="inline-flex items-center rounded-full border border-slate-200 bg-white px-3 py-1">Trusted</span>
+        </div>
+      </div>
+      <div>
+        <div class="mb-3 text-sm font-semibold text-slate-900">Navigasi</div>
+        <ul class="space-y-2 text-sm">
+          <li><a class="hover:text-[color:var(--brand)]" href="paket.html">Paket Tur</a></li>
+          <li><a class="hover:text-[color:var(--brand)]" href="tentang.html">Tentang</a></li>
+          <li><a class="hover:text-[color:var(--brand)]" href="blog.html">Blog</a></li>
+          <li><a class="hover:text-[color:var(--brand)]" href="faq.html">FAQ</a></li>
+          <li><a class="hover:text-[color:var(--brand)]" href="privasi.html">Kebijakan Privasi</a></li>
+          <li><a class="hover:text-[color:var(--brand)]" href="syarat.html">Syarat & Ketentuan</a></li>
+        </ul>
+      </div>
+      <div>
+        <div class="mb-3 text-sm font-semibold text-slate-900">Kontak</div>
+        <ul class="space-y-2 text-sm text-slate-700">
+          <li>Alamat: Jl. Harmoni No. 88, Jakarta</li>
+          <li>Email: <a class="text-[color:var(--accent)]" href="mailto:halo@auroratravels.id">halo@auroratravels.id</a>
+          </li>
+          <li>Telepon: <a class="text-[color:var(--accent)]" href="tel:+622112345678">(021) 123-456-78</a></li>
+          <li>WhatsApp: <a class="text-[color:var(--accent)]" href="https://wa.me/6281234567890" target="_blank"
+              rel="noreferrer">+62 812-3456-7890</a></li>
+        </ul>
+      </div>
+      <div>
+        <div class="mb-3 text-sm font-semibold text-slate-900">Berlangganan Newsletter</div>
+        <div class="rounded-2xl border border-slate-200 bg-white shadow-sm p-4">
+          <form id="newsForm" class="flex flex-col gap-3">
+            <input id="newsEmail" type="email" placeholder="Email Anda"
+              class="w-full rounded-xl border border-slate-200 px-3 py-2 text-sm focus:outline-none focus:ring-2 focus:ring-[color:var(--accent)]" />
+            <button
+              class="inline-flex items-center justify-center rounded-2xl bg-[color:var(--brand)] px-5 py-2.5 text-sm font-semibold text-white shadow-sm transition hover:brightness-110"
+              type="submit">Langganan</button>
+            <p class="text-xs text-slate-500">Dapatkan promo & tips perjalanan terbaru setiap minggu.</p>
+            <div id="newsThanks" class="hidden text-sm text-[color:var(--brand)]">Terima kasih! Kami telah menambahkan
+              Anda ke daftar kami.</div>
+          </form>
+        </div>
+      </div>
+    </div>
+    <div class="border-t border-slate-200 py-6 text-center text-xs text-slate-500">© 2025 Aurora Travels. All rights
+      reserved.</div>
+  </footer>
+
+  <!-- Floating WhatsApp -->
+  <a id="waFloat" href="#" target="_blank" rel="noreferrer"
+    class="fixed bottom-5 right-5 inline-flex items-center gap-2 rounded-full bg-green-500 px-4 py-3 text-white shadow-lg ring-1 ring-black/5 transition hover:brightness-110">
+    <svg aria-hidden="true" width="18" height="18" viewBox="0 0 32 32" fill="currentColor">
+      <path
+        d="M19.11 17.3c-.27-.13-1.57-.77-1.82-.86-.24-.09-.42-.13-.6.13-.18.26-.69.85-.85 1.03-.16.19-.31.19-.58.06-.27-.13-1.14-.42-2.17-1.35-.8-.71-1.34-1.58-1.5-1.85-.16-.26-.02-.4.11-.53.12-.12.27-.31.4-.47.13-.16.18-.26.27-.44.09-.19.04-.32-.02-.45-.06-.13-.6-1.45-.82-1.99-.22-.53-.44-.46-.6-.47l-.51-.01c-.16 0-.45.06-.69.32-.24.26-.91.9-.91 2.2 0 1.3.94 2.55 1.07 2.72.13.17 1.85 2.82 4.49 3.96.63.27 1.12.43 1.5.55.63.2 1.2.17 1.65.1.5-.07 1.57-.64 1.79-1.27.22-.63.22-1.17.15-1.28-.06-.11-.24-.18-.51-.31z" />
+      <path
+        d="M16.01 3C9.94 3 5 7.94 5 13.99c0 2.19.64 4.23 1.75 5.94L6 28l8.26-2.71c1.7.94 3.64 1.47 5.75 1.47 6.07 0 11-4.94 11-11S22.08 3 16.01 3zm4.01 19.58c-1.82 0-3.5-.53-4.93-1.44l-.35-.21-4.92 1.61 1.6-4.8-.23-.37a8.88 8.88 0 0 1-1.38-4.79c0-4.93 4.01-8.94 8.95-8.94s8.95 4.01 8.95 8.94-4.01 9-8.95 9z" />
+    </svg>
+    <span class="hidden sm:inline">WhatsApp</span>
+  </a>
+
+  <!-- Scripts -->
+  <script>
+    const WA_NUMBER = '6281234567890';
+    const pkgTitle = 'Bali Escape 5H4M';
+    const waText = encodeURIComponent(
+      `Halo Aurora Travels, saya ingin *booking* paket berikut:%0A` +
+      `• Paket: ${pkgTitle}%0A• Destinasi: Bali%0A• Durasi: 5H4M%0A` +
+      `Mohon info ketersediaan & jadwal terdekat.`
+    );
+    // Floating WA
+    document.getElementById('waFloat').href = `https://wa.me/${WA_NUMBER}?text=${waText}`;
+    // Sidebar & mobile CTA WA
+    document.getElementById('btnBooking').href = `https://wa.me/${WA_NUMBER}?text=${waText}`;
+    document.getElementById('btnBookingMobile').href = `https://wa.me/${WA_NUMBER}?text=${waText}`;
+
+    // Gallery switcher
+    document.querySelectorAll('.thumb').forEach(t => {
+      t.addEventListener('click', () => { document.getElementById('mainImg').src = t.dataset.src; });
+    });
+
+    // Tabs
+    const tabs = ['it', 'inc', 'exc', 'faq'];
+    document.querySelectorAll('.tab-btn').forEach(btn => {
+      btn.addEventListener('click', () => {
+        const target = btn.dataset.tab;
+        tabs.forEach(t => {
+          document.getElementById('tab-' + t).classList.toggle('hidden', t !== target);
+        });
+        document.querySelectorAll('.tab-btn').forEach(b => {
+          b.classList.remove('bg-[color:var(--brand)]/10', 'text-[color:var(--brand)]');
+          b.classList.add('text-slate-700');
+        });
+        btn.classList.add('bg-[color:var(--brand)]/10', 'text-[color:var(--brand)]');
+        btn.classList.remove('text-slate-700');
+      });
+    });
+
+    // Newsletter
+    const nf = document.getElementById('newsForm');
+    if (nf) nf.addEventListener('submit', e => {
+      e.preventDefault();
+      const em = document.getElementById('newsEmail').value.trim();
+      if (!/\S+@\S+\.\S+/.test(em)) return alert('Email tidak valid');
+      document.getElementById('newsThanks').classList.remove('hidden');
+    });
+  </script>
+</body>
+
+</html>
